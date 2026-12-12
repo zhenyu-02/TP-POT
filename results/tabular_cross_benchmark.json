@@ -1,0 +1,437 @@
+{
+  "elapsed_sec": 282.5,
+  "n_datasets": 12,
+  "mean_AP": {
+    "BestSingle": 0.7001,
+    "RankNorm": 0.6125,
+    "ProbitRank": 0.6411,
+    "KriegelErf": 0.5863,
+    "YeoJohnson": 0.619,
+    "NaiveBody": 0.6289,
+    "Z_Mean": 0.6185,
+    "Z_Max": 0.5947,
+    "ParamGPD": 0.6238,
+    "TP_POT": 0.6263
+  },
+  "mean_ROC": {
+    "BestSingle": 0.9354,
+    "RankNorm": 0.9138,
+    "ProbitRank": 0.9166,
+    "KriegelErf": 0.9003,
+    "YeoJohnson": 0.9145,
+    "NaiveBody": 0.9162,
+    "Z_Mean": 0.9077,
+    "Z_Max": 0.8933,
+    "ParamGPD": 0.9127,
+    "TP_POT": 0.9128
+  },
+  "TP_POT_vs_others": {
+    "BestSingle": {
+      "delta_ap_pp": -7.38,
+      "wins": "0/12",
+      "p_wilc": 0.0005
+    },
+    "RankNorm": {
+      "delta_ap_pp": 1.38,
+      "wins": "6/12",
+      "p_wilc": 0.7334
+    },
+    "ProbitRank": {
+      "delta_ap_pp": -1.48,
+      "wins": "5/12",
+      "p_wilc": 0.2036
+    },
+    "KriegelErf": {
+      "delta_ap_pp": 4.0,
+      "wins": "8/12",
+      "p_wilc": 0.3804
+    },
+    "YeoJohnson": {
+      "delta_ap_pp": 0.73,
+      "wins": "4/12",
+      "p_wilc": 0.9697
+    },
+    "NaiveBody": {
+      "delta_ap_pp": -0.26,
+      "wins": "5/12",
+      "p_wilc": 0.791
+    },
+    "Z_Mean": {
+      "delta_ap_pp": 0.78,
+      "wins": "5/12",
+      "p_wilc": 1.0
+    },
+    "Z_Max": {
+      "delta_ap_pp": 3.16,
+      "wins": "11/12",
+      "p_wilc": 0.0049
+    },
+    "ParamGPD": {
+      "delta_ap_pp": 0.25,
+      "wins": "5/12",
+      "p_wilc": 0.791
+    }
+  },
+  "per_dataset": [
+    {
+      "dataset": "WDBC",
+      "n_total": 569,
+      "dim": 30,
+      "med_eta_disparity": 2.7,
+      "AP": {
+        "BestSingle": 0.8468,
+        "RankNorm": 0.8033,
+        "ProbitRank": 0.799,
+        "KriegelErf": 0.797,
+        "YeoJohnson": 0.8047,
+        "NaiveBody": 0.7937,
+        "Z_Mean": 0.7984,
+        "Z_Max": 0.7804,
+        "ParamGPD": 0.7113,
+        "TP_POT": 0.7887
+      },
+      "ROC": {
+        "BestSingle": 0.9666,
+        "RankNorm": 0.9649,
+        "ProbitRank": 0.9632,
+        "KriegelErf": 0.9621,
+        "YeoJohnson": 0.9632,
+        "NaiveBody": 0.9616,
+        "Z_Mean": 0.9636,
+        "Z_Max": 0.9573,
+        "ParamGPD": 0.956,
+        "TP_POT": 0.9606
+      }
+    },
+    {
+      "dataset": "Digits-0",
+      "n_total": 1797,
+      "dim": 64,
+      "med_eta_disparity": 20.0,
+      "AP": {
+        "BestSingle": 0.5475,
+        "RankNorm": 0.4307,
+        "ProbitRank": 0.3996,
+        "KriegelErf": 0.3657,
+        "YeoJohnson": 0.414,
+        "NaiveBody": 0.4411,
+        "Z_Mean": 0.3986,
+        "Z_Max": 0.2932,
+        "ParamGPD": 0.372,
+        "TP_POT": 0.3842
+      },
+      "ROC": {
+        "BestSingle": 0.9448,
+        "RankNorm": 0.9067,
+        "ProbitRank": 0.8975,
+        "KriegelErf": 0.8656,
+        "YeoJohnson": 0.9051,
+        "NaiveBody": 0.9142,
+        "Z_Mean": 0.8929,
+        "Z_Max": 0.8225,
+        "ParamGPD": 0.8846,
+        "TP_POT": 0.8894
+      }
+    },
+    {
+      "dataset": "Digits-8",
+      "n_total": 1797,
+      "dim": 64,
+      "med_eta_disparity": 18.9,
+      "AP": {
+        "BestSingle": 0.3381,
+        "RankNorm": 0.2661,
+        "ProbitRank": 0.2779,
+        "KriegelErf": 0.2426,
+        "YeoJohnson": 0.2812,
+        "NaiveBody": 0.289,
+        "Z_Mean": 0.2372,
+        "Z_Max": 0.2518,
+        "ParamGPD": 0.2803,
+        "TP_POT": 0.2798
+      },
+      "ROC": {
+        "BestSingle": 0.8469,
+        "RankNorm": 0.7896,
+        "ProbitRank": 0.7975,
+        "KriegelErf": 0.7523,
+        "YeoJohnson": 0.7997,
+        "NaiveBody": 0.8094,
+        "Z_Mean": 0.7361,
+        "Z_Max": 0.7478,
+        "ParamGPD": 0.7969,
+        "TP_POT": 0.7962
+      }
+    },
+    {
+      "dataset": "Mammography",
+      "n_total": 10000,
+      "dim": 6,
+      "med_eta_disparity": 33.6,
+      "AP": {
+        "BestSingle": 0.4648,
+        "RankNorm": 0.4494,
+        "ProbitRank": 0.4468,
+        "KriegelErf": 0.4313,
+        "YeoJohnson": 0.3822,
+        "NaiveBody": 0.3989,
+        "Z_Mean": 0.4155,
+        "Z_Max": 0.3928,
+        "ParamGPD": 0.3969,
+        "TP_POT": 0.3771
+      },
+      "ROC": {
+        "BestSingle": 0.8778,
+        "RankNorm": 0.8786,
+        "ProbitRank": 0.8772,
+        "KriegelErf": 0.8748,
+        "YeoJohnson": 0.8695,
+        "NaiveBody": 0.8742,
+        "Z_Mean": 0.8771,
+        "Z_Max": 0.8733,
+        "ParamGPD": 0.8743,
+        "TP_POT": 0.8733
+      }
+    },
+    {
+      "dataset": "Satellite",
+      "n_total": 5100,
+      "dim": 36,
+      "med_eta_disparity": 9.3,
+      "AP": {
+        "BestSingle": 0.803,
+        "RankNorm": 0.7386,
+        "ProbitRank": 0.7767,
+        "KriegelErf": 0.7288,
+        "YeoJohnson": 0.7138,
+        "NaiveBody": 0.7501,
+        "Z_Mean": 0.7698,
+        "Z_Max": 0.7658,
+        "ParamGPD": 0.7833,
+        "TP_POT": 0.7779
+      },
+      "ROC": {
+        "BestSingle": 0.9774,
+        "RankNorm": 0.9726,
+        "ProbitRank": 0.9775,
+        "KriegelErf": 0.9734,
+        "YeoJohnson": 0.9753,
+        "NaiveBody": 0.9747,
+        "Z_Mean": 0.9771,
+        "Z_Max": 0.9746,
+        "ParamGPD": 0.9764,
+        "TP_POT": 0.977
+      }
+    },
+    {
+      "dataset": "Ionosphere",
+      "n_total": 351,
+      "dim": 34,
+      "med_eta_disparity": 5.0,
+      "AP": {
+        "BestSingle": 0.9334,
+        "RankNorm": 0.8999,
+        "ProbitRank": 0.8925,
+        "KriegelErf": 0.902,
+        "YeoJohnson": 0.9091,
+        "NaiveBody": 0.8953,
+        "Z_Mean": 0.9008,
+        "Z_Max": 0.8799,
+        "ParamGPD": 0.8995,
+        "TP_POT": 0.9025
+      },
+      "ROC": {
+        "BestSingle": 0.981,
+        "RankNorm": 0.9658,
+        "ProbitRank": 0.9616,
+        "KriegelErf": 0.9636,
+        "YeoJohnson": 0.965,
+        "NaiveBody": 0.9606,
+        "Z_Mean": 0.9649,
+        "Z_Max": 0.9532,
+        "ParamGPD": 0.9634,
+        "TP_POT": 0.9621
+      }
+    },
+    {
+      "dataset": "Spambase",
+      "n_total": 4601,
+      "dim": 57,
+      "med_eta_disparity": 3409546.2,
+      "AP": {
+        "BestSingle": 0.5273,
+        "RankNorm": 0.5759,
+        "ProbitRank": 0.5155,
+        "KriegelErf": 0.5664,
+        "YeoJohnson": 0.3842,
+        "NaiveBody": 0.451,
+        "Z_Mean": 0.4873,
+        "Z_Max": 0.4284,
+        "ParamGPD": 0.3922,
+        "TP_POT": 0.4656
+      },
+      "ROC": {
+        "BestSingle": 0.8653,
+        "RankNorm": 0.8568,
+        "ProbitRank": 0.8421,
+        "KriegelErf": 0.8395,
+        "YeoJohnson": 0.8201,
+        "NaiveBody": 0.8183,
+        "Z_Mean": 0.84,
+        "Z_Max": 0.83,
+        "ParamGPD": 0.8134,
+        "TP_POT": 0.8317
+      }
+    },
+    {
+      "dataset": "Pendigits-0",
+      "n_total": 10000,
+      "dim": 16,
+      "med_eta_disparity": 7.9,
+      "AP": {
+        "BestSingle": 0.9892,
+        "RankNorm": 0.7329,
+        "ProbitRank": 0.9482,
+        "KriegelErf": 0.7054,
+        "YeoJohnson": 0.9492,
+        "NaiveBody": 0.8901,
+        "Z_Mean": 0.9106,
+        "Z_Max": 0.9358,
+        "ParamGPD": 0.9705,
+        "TP_POT": 0.9664
+      },
+      "ROC": {
+        "BestSingle": 0.9989,
+        "RankNorm": 0.9617,
+        "ProbitRank": 0.9944,
+        "KriegelErf": 0.9668,
+        "YeoJohnson": 0.9938,
+        "NaiveBody": 0.9898,
+        "Z_Mean": 0.992,
+        "Z_Max": 0.9945,
+        "ParamGPD": 0.9969,
+        "TP_POT": 0.9965
+      }
+    },
+    {
+      "dataset": "Optdigits-0",
+      "n_total": 5620,
+      "dim": 64,
+      "med_eta_disparity": 23.5,
+      "AP": {
+        "BestSingle": 0.6719,
+        "RankNorm": 0.4408,
+        "ProbitRank": 0.453,
+        "KriegelErf": 0.3679,
+        "YeoJohnson": 0.4342,
+        "NaiveBody": 0.4809,
+        "Z_Mean": 0.4037,
+        "Z_Max": 0.2888,
+        "ParamGPD": 0.4663,
+        "TP_POT": 0.4
+      },
+      "ROC": {
+        "BestSingle": 0.9706,
+        "RankNorm": 0.9136,
+        "ProbitRank": 0.9221,
+        "KriegelErf": 0.8805,
+        "YeoJohnson": 0.917,
+        "NaiveBody": 0.9306,
+        "Z_Mean": 0.9006,
+        "Z_Max": 0.8357,
+        "ParamGPD": 0.9274,
+        "TP_POT": 0.9054
+      }
+    },
+    {
+      "dataset": "Shuttle",
+      "n_total": 10000,
+      "dim": 9,
+      "med_eta_disparity": 21.9,
+      "AP": {
+        "BestSingle": 0.9187,
+        "RankNorm": 0.9527,
+        "ProbitRank": 0.9413,
+        "KriegelErf": 0.9256,
+        "YeoJohnson": 0.9574,
+        "NaiveBody": 0.9114,
+        "Z_Mean": 0.8936,
+        "Z_Max": 0.8585,
+        "ParamGPD": 0.9226,
+        "TP_POT": 0.8901
+      },
+      "ROC": {
+        "BestSingle": 0.99,
+        "RankNorm": 0.9921,
+        "ProbitRank": 0.9904,
+        "KriegelErf": 0.9842,
+        "YeoJohnson": 0.9917,
+        "NaiveBody": 0.9893,
+        "Z_Mean": 0.9844,
+        "Z_Max": 0.9722,
+        "ParamGPD": 0.9884,
+        "TP_POT": 0.9872
+      }
+    },
+    {
+      "dataset": "Musk-like/Letter-A",
+      "n_total": 10000,
+      "dim": 16,
+      "med_eta_disparity": 4.6,
+      "AP": {
+        "BestSingle": 0.7782,
+        "RankNorm": 0.5097,
+        "ProbitRank": 0.6816,
+        "KriegelErf": 0.4662,
+        "YeoJohnson": 0.6353,
+        "NaiveBody": 0.6823,
+        "Z_Mean": 0.6498,
+        "Z_Max": 0.7136,
+        "ParamGPD": 0.728,
+        "TP_POT": 0.7289
+      },
+      "ROC": {
+        "BestSingle": 0.9725,
+        "RankNorm": 0.9311,
+        "ProbitRank": 0.9423,
+        "KriegelErf": 0.9283,
+        "YeoJohnson": 0.9399,
+        "NaiveBody": 0.9367,
+        "Z_Mean": 0.9351,
+        "Z_Max": 0.9427,
+        "ParamGPD": 0.9448,
+        "TP_POT": 0.945
+      }
+    },
+    {
+      "dataset": "MagicGamma",
+      "n_total": 10000,
+      "dim": 10,
+      "med_eta_disparity": 8.5,
+      "AP": {
+        "BestSingle": 0.582,
+        "RankNorm": 0.5504,
+        "ProbitRank": 0.5608,
+        "KriegelErf": 0.5362,
+        "YeoJohnson": 0.563,
+        "NaiveBody": 0.5625,
+        "Z_Mean": 0.5562,
+        "Z_Max": 0.5468,
+        "ParamGPD": 0.5631,
+        "TP_POT": 0.5543
+      },
+      "ROC": {
+        "BestSingle": 0.8331,
+        "RankNorm": 0.8324,
+        "ProbitRank": 0.8339,
+        "KriegelErf": 0.8126,
+        "YeoJohnson": 0.8341,
+        "NaiveBody": 0.8351,
+        "Z_Mean": 0.8291,
+        "Z_Max": 0.8158,
+        "ParamGPD": 0.8297,
+        "TP_POT": 0.8292
+      }
+    }
+  ]
+}

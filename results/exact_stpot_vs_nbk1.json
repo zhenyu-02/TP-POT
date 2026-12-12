@@ -1,0 +1,18 @@
+{
+  "Ext4_Mixed": {
+    "ST_POT_mean": 0.4909,
+    "NaiveBody_k1_mean": 0.4819,
+    "delta_pp": 0.9,
+    "p_boot": 0.2616,
+    "p_wilc": 0.05613,
+    "wtl": "104/1/75"
+  },
+  "Ext6_All": {
+    "ST_POT_mean": 0.4918,
+    "NaiveBody_k1_mean": 0.4707,
+    "delta_pp": 2.11,
+    "p_boot": 0.0198,
+    "p_wilc": 0.004125,
+    "wtl": "103/0/77"
+  }
+}

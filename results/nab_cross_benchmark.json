@@ -1,0 +1,451 @@
+{
+  "n_all": 52,
+  "n_real": 46,
+  "elapsed_sec": 40.4,
+  "NAB_All_Labeled": {
+    "n": 52,
+    "means": {
+      "Single_IForest": {
+        "VUS-PR": 0.2616,
+        "VUS-ROC": 0.6047,
+        "AUC-PR": 0.2577,
+        "Standard-F1": 0.3217
+      },
+      "Single_PCA": {
+        "VUS-PR": 0.2603,
+        "VUS-ROC": 0.5912,
+        "AUC-PR": 0.2556,
+        "Standard-F1": 0.3122
+      },
+      "Single_kNN": {
+        "VUS-PR": 0.3032,
+        "VUS-ROC": 0.621,
+        "AUC-PR": 0.2992,
+        "Standard-F1": 0.351
+      },
+      "Single_LOF": {
+        "VUS-PR": 0.253,
+        "VUS-ROC": 0.5965,
+        "AUC-PR": 0.2506,
+        "Standard-F1": 0.3141
+      },
+      "Single_Diff1": {
+        "VUS-PR": 0.1477,
+        "VUS-ROC": 0.5359,
+        "AUC-PR": 0.1434,
+        "Standard-F1": 0.2188
+      },
+      "RankNorm": {
+        "VUS-PR": 0.2277,
+        "VUS-ROC": 0.6056,
+        "AUC-PR": 0.2217,
+        "Standard-F1": 0.2957
+      },
+      "KriegelErf": {
+        "VUS-PR": 0.2335,
+        "VUS-ROC": 0.6101,
+        "AUC-PR": 0.2266,
+        "Standard-F1": 0.3104
+      },
+      "ProbitRank": {
+        "VUS-PR": 0.2562,
+        "VUS-ROC": 0.617,
+        "AUC-PR": 0.25,
+        "Standard-F1": 0.3166
+      },
+      "YeoJohnson": {
+        "VUS-PR": 0.2606,
+        "VUS-ROC": 0.6163,
+        "AUC-PR": 0.2525,
+        "Standard-F1": 0.3209
+      },
+      "NaiveBody": {
+        "VUS-PR": 0.2723,
+        "VUS-ROC": 0.6145,
+        "AUC-PR": 0.2672,
+        "Standard-F1": 0.3287
+      },
+      "Z_Max": {
+        "VUS-PR": 0.2834,
+        "VUS-ROC": 0.6169,
+        "AUC-PR": 0.2768,
+        "Standard-F1": 0.3321
+      },
+      "ParamGPD": {
+        "VUS-PR": 0.2721,
+        "VUS-ROC": 0.618,
+        "AUC-PR": 0.2673,
+        "Standard-F1": 0.3255
+      },
+      "TP_POT": {
+        "VUS-PR": 0.2908,
+        "VUS-ROC": 0.6188,
+        "AUC-PR": 0.2851,
+        "Standard-F1": 0.3321
+      },
+      "ST_POT": {
+        "VUS-PR": 0.29,
+        "VUS-ROC": 0.6209,
+        "AUC-PR": 0.2837,
+        "Standard-F1": 0.3308
+      }
+    },
+    "paired_VUS_PR": {
+      "TP_POT_vs_RankNorm": {
+        "delta_pp": 6.32,
+        "p_boot": 0.0,
+        "p_wilc": 1e-06,
+        "wtl": "42/0/10"
+      },
+      "TP_POT_vs_KriegelErf": {
+        "delta_pp": 5.73,
+        "p_boot": 0.0,
+        "p_wilc": 0.0,
+        "wtl": "40/0/12"
+      },
+      "TP_POT_vs_ProbitRank": {
+        "delta_pp": 3.46,
+        "p_boot": 0.0,
+        "p_wilc": 0.00037,
+        "wtl": "36/0/16"
+      },
+      "TP_POT_vs_YeoJohnson": {
+        "delta_pp": 3.02,
+        "p_boot": 0.0,
+        "p_wilc": 0.006835,
+        "wtl": "34/0/18"
+      },
+      "TP_POT_vs_NaiveBody": {
+        "delta_pp": 1.85,
+        "p_boot": 0.0,
+        "p_wilc": 0.00202,
+        "wtl": "36/0/16"
+      },
+      "TP_POT_vs_Z_Max": {
+        "delta_pp": 0.74,
+        "p_boot": 0.0838,
+        "p_wilc": 0.215516,
+        "wtl": "28/0/24"
+      },
+      "TP_POT_vs_ParamGPD": {
+        "delta_pp": 1.87,
+        "p_boot": 0.0008,
+        "p_wilc": 0.009419,
+        "wtl": "36/1/15"
+      },
+      "TP_POT_vs_Single_IForest": {
+        "delta_pp": 2.93,
+        "p_boot": 0.001,
+        "p_wilc": 0.014661,
+        "wtl": "34/0/18"
+      },
+      "TP_POT_vs_Single_PCA": {
+        "delta_pp": 3.05,
+        "p_boot": 0.0434,
+        "p_wilc": 0.105011,
+        "wtl": "31/0/21"
+      },
+      "TP_POT_vs_Single_kNN": {
+        "delta_pp": -1.24,
+        "p_boot": 0.0238,
+        "p_wilc": 0.041355,
+        "wtl": "21/0/31"
+      },
+      "TP_POT_vs_Single_LOF": {
+        "delta_pp": 3.78,
+        "p_boot": 0.0,
+        "p_wilc": 0.000333,
+        "wtl": "35/0/17"
+      },
+      "ST_POT_vs_RankNorm": {
+        "delta_pp": 6.24,
+        "p_boot": 0.0,
+        "p_wilc": 1e-06,
+        "wtl": "43/0/9"
+      },
+      "ST_POT_vs_KriegelErf": {
+        "delta_pp": 5.65,
+        "p_boot": 0.0,
+        "p_wilc": 0.0,
+        "wtl": "41/0/11"
+      },
+      "ST_POT_vs_ProbitRank": {
+        "delta_pp": 3.39,
+        "p_boot": 0.0,
+        "p_wilc": 0.000682,
+        "wtl": "37/0/15"
+      },
+      "ST_POT_vs_YeoJohnson": {
+        "delta_pp": 2.94,
+        "p_boot": 0.0,
+        "p_wilc": 0.005177,
+        "wtl": "35/0/17"
+      },
+      "ST_POT_vs_NaiveBody": {
+        "delta_pp": 1.78,
+        "p_boot": 0.0,
+        "p_wilc": 0.002575,
+        "wtl": "36/0/16"
+      },
+      "ST_POT_vs_Z_Max": {
+        "delta_pp": 0.66,
+        "p_boot": 0.1684,
+        "p_wilc": 0.163511,
+        "wtl": "28/0/24"
+      },
+      "ST_POT_vs_ParamGPD": {
+        "delta_pp": 1.8,
+        "p_boot": 0.0016,
+        "p_wilc": 0.015807,
+        "wtl": "36/0/16"
+      },
+      "ST_POT_vs_Single_IForest": {
+        "delta_pp": 2.85,
+        "p_boot": 0.0022,
+        "p_wilc": 0.023352,
+        "wtl": "32/0/20"
+      },
+      "ST_POT_vs_Single_PCA": {
+        "delta_pp": 2.98,
+        "p_boot": 0.0438,
+        "p_wilc": 0.055818,
+        "wtl": "32/0/20"
+      },
+      "ST_POT_vs_Single_kNN": {
+        "delta_pp": -1.32,
+        "p_boot": 0.0274,
+        "p_wilc": 0.030901,
+        "wtl": "20/0/32"
+      },
+      "ST_POT_vs_Single_LOF": {
+        "delta_pp": 3.71,
+        "p_boot": 0.0,
+        "p_wilc": 0.000218,
+        "wtl": "36/0/16"
+      }
+    }
+  },
+  "NAB_RealWorld_Only": {
+    "n": 46,
+    "means": {
+      "Single_IForest": {
+        "VUS-PR": 0.2543,
+        "VUS-ROC": 0.6056,
+        "AUC-PR": 0.2506,
+        "Standard-F1": 0.3128
+      },
+      "Single_PCA": {
+        "VUS-PR": 0.2665,
+        "VUS-ROC": 0.6035,
+        "AUC-PR": 0.2618,
+        "Standard-F1": 0.3136
+      },
+      "Single_kNN": {
+        "VUS-PR": 0.2953,
+        "VUS-ROC": 0.6241,
+        "AUC-PR": 0.2916,
+        "Standard-F1": 0.341
+      },
+      "Single_LOF": {
+        "VUS-PR": 0.2534,
+        "VUS-ROC": 0.5954,
+        "AUC-PR": 0.2508,
+        "Standard-F1": 0.3108
+      },
+      "Single_Diff1": {
+        "VUS-PR": 0.1494,
+        "VUS-ROC": 0.5453,
+        "AUC-PR": 0.1451,
+        "Standard-F1": 0.2178
+      },
+      "RankNorm": {
+        "VUS-PR": 0.2259,
+        "VUS-ROC": 0.6096,
+        "AUC-PR": 0.2195,
+        "Standard-F1": 0.2895
+      },
+      "KriegelErf": {
+        "VUS-PR": 0.2311,
+        "VUS-ROC": 0.6134,
+        "AUC-PR": 0.2241,
+        "Standard-F1": 0.3047
+      },
+      "ProbitRank": {
+        "VUS-PR": 0.2515,
+        "VUS-ROC": 0.6196,
+        "AUC-PR": 0.2448,
+        "Standard-F1": 0.3074
+      },
+      "YeoJohnson": {
+        "VUS-PR": 0.2618,
+        "VUS-ROC": 0.6202,
+        "AUC-PR": 0.2532,
+        "Standard-F1": 0.3173
+      },
+      "NaiveBody": {
+        "VUS-PR": 0.2723,
+        "VUS-ROC": 0.6179,
+        "AUC-PR": 0.2672,
+        "Standard-F1": 0.3224
+      },
+      "Z_Max": {
+        "VUS-PR": 0.2796,
+        "VUS-ROC": 0.6186,
+        "AUC-PR": 0.2731,
+        "Standard-F1": 0.3219
+      },
+      "ParamGPD": {
+        "VUS-PR": 0.2613,
+        "VUS-ROC": 0.6198,
+        "AUC-PR": 0.2567,
+        "Standard-F1": 0.3132
+      },
+      "TP_POT": {
+        "VUS-PR": 0.2814,
+        "VUS-ROC": 0.6206,
+        "AUC-PR": 0.2759,
+        "Standard-F1": 0.3199
+      },
+      "ST_POT": {
+        "VUS-PR": 0.2808,
+        "VUS-ROC": 0.6231,
+        "AUC-PR": 0.2746,
+        "Standard-F1": 0.3191
+      }
+    },
+    "paired_VUS_PR": {
+      "TP_POT_vs_RankNorm": {
+        "delta_pp": 5.55,
+        "p_boot": 0.0,
+        "p_wilc": 3e-06,
+        "wtl": "36/0/10"
+      },
+      "TP_POT_vs_KriegelErf": {
+        "delta_pp": 5.03,
+        "p_boot": 0.0,
+        "p_wilc": 0.0,
+        "wtl": "35/0/11"
+      },
+      "TP_POT_vs_ProbitRank": {
+        "delta_pp": 2.99,
+        "p_boot": 0.0002,
+        "p_wilc": 0.002137,
+        "wtl": "31/0/15"
+      },
+      "TP_POT_vs_YeoJohnson": {
+        "delta_pp": 1.96,
+        "p_boot": 0.004,
+        "p_wilc": 0.066102,
+        "wtl": "28/0/18"
+      },
+      "TP_POT_vs_NaiveBody": {
+        "delta_pp": 0.91,
+        "p_boot": 0.0104,
+        "p_wilc": 0.022054,
+        "wtl": "30/0/16"
+      },
+      "TP_POT_vs_Z_Max": {
+        "delta_pp": 0.18,
+        "p_boot": 0.6206,
+        "p_wilc": 0.753631,
+        "wtl": "23/0/23"
+      },
+      "TP_POT_vs_ParamGPD": {
+        "delta_pp": 2.01,
+        "p_boot": 0.002,
+        "p_wilc": 0.030652,
+        "wtl": "31/1/14"
+      },
+      "TP_POT_vs_Single_IForest": {
+        "delta_pp": 2.71,
+        "p_boot": 0.0034,
+        "p_wilc": 0.039161,
+        "wtl": "29/0/17"
+      },
+      "TP_POT_vs_Single_PCA": {
+        "delta_pp": 1.5,
+        "p_boot": 0.305,
+        "p_wilc": 0.42239,
+        "wtl": "26/0/20"
+      },
+      "TP_POT_vs_Single_kNN": {
+        "delta_pp": -1.38,
+        "p_boot": 0.025,
+        "p_wilc": 0.040247,
+        "wtl": "17/0/29"
+      },
+      "TP_POT_vs_Single_LOF": {
+        "delta_pp": 2.8,
+        "p_boot": 0.0,
+        "p_wilc": 0.001103,
+        "wtl": "31/0/15"
+      },
+      "ST_POT_vs_RankNorm": {
+        "delta_pp": 5.49,
+        "p_boot": 0.0,
+        "p_wilc": 2e-06,
+        "wtl": "37/0/9"
+      },
+      "ST_POT_vs_KriegelErf": {
+        "delta_pp": 4.97,
+        "p_boot": 0.0,
+        "p_wilc": 0.0,
+        "wtl": "36/0/10"
+      },
+      "ST_POT_vs_ProbitRank": {
+        "delta_pp": 2.93,
+        "p_boot": 0.0002,
+        "p_wilc": 0.00397,
+        "wtl": "32/0/14"
+      },
+      "ST_POT_vs_YeoJohnson": {
+        "delta_pp": 1.9,
+        "p_boot": 0.0044,
+        "p_wilc": 0.051194,
+        "wtl": "29/0/17"
+      },
+      "ST_POT_vs_NaiveBody": {
+        "delta_pp": 0.85,
+        "p_boot": 0.0128,
+        "p_wilc": 0.027124,
+        "wtl": "30/0/16"
+      },
+      "ST_POT_vs_Z_Max": {
+        "delta_pp": 0.12,
+        "p_boot": 0.7662,
+        "p_wilc": 0.610805,
+        "wtl": "23/0/23"
+      },
+      "ST_POT_vs_ParamGPD": {
+        "delta_pp": 1.95,
+        "p_boot": 0.0034,
+        "p_wilc": 0.0381,
+        "wtl": "31/0/15"
+      },
+      "ST_POT_vs_Single_IForest": {
+        "delta_pp": 2.65,
+        "p_boot": 0.006,
+        "p_wilc": 0.048571,
+        "wtl": "28/0/18"
+      },
+      "ST_POT_vs_Single_PCA": {
+        "delta_pp": 1.43,
+        "p_boot": 0.3114,
+        "p_wilc": 0.267888,
+        "wtl": "27/0/19"
+      },
+      "ST_POT_vs_Single_kNN": {
+        "delta_pp": -1.45,
+        "p_boot": 0.0284,
+        "p_wilc": 0.040247,
+        "wtl": "16/0/30"
+      },
+      "ST_POT_vs_Single_LOF": {
+        "delta_pp": 2.74,
+        "p_boot": 0.0002,
+        "p_wilc": 0.000681,
+        "wtl": "32/0/14"
+      }
+    }
+  }
+}

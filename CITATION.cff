@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use TP-POT, PrismAD, or NeuroPrism in your research, please cite this paper and repository using the metadata below."
+type: software
+title: "Two-Point Upper-Tail Calibration for Heterogeneous Time Series Anomaly Detection"
+authors:
+  - family-names: "Wang"
+    given-names: "Zhenyu"
+    orcid: "https://orcid.org/0009-0006-8671-7871"
+version: "1.0.0"
+date-released: "2026-12-12"
+repository-code: "https://github.com/zhenyu-02/TP-POT"
+url: "https://github.com/zhenyu-02/TP-POT"
+license: MIT
+keywords:
+  - time series anomaly detection
+  - extreme value theory
+  - score calibration
+  - peaks over threshold
+  - formal verification
+  - lean4
