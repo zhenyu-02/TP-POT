@@ -10,7 +10,7 @@
 
 Combining heterogeneous anomaly detectors often performs *worse* than the best single model because heavy-tailed detectors drown bounded ones under $z$-score/IQR scaling, while rank normalization saturates above the training maximum.
 
-- **Two-point upper-tail pinning (0 params, causal)**: anchors every detector directly at prefix quantiles $(Q_{95,\text{tr}}, Q_{99.5,\text{tr}})$ with unbounded $\operatorname{asinh}$ continuation — no tail-index ($\hat{\xi}$) fitting required.
+- **Two-point upper-tail pinning (0 params, causal)**: anchors every detector directly at prefix quantiles $(Q_{95,\text{tr}}, Q_{99.5,\text{tr}})$ with unbounded `asinh` continuation — no tail-index ($\hat{\xi}$) fitting required.
 - **Fast & strong without pretraining**: across 530 blind `TSB-AD` streams and 52 `NAB` streams (hyperparameters locked once on 20 tuning series), `PrismAD` runs in **3.55 min on a single T4** (**82× faster** than `AxonAD`), and `NeuroPrism` reaches **0.5763 VUS-PR** on `TSB-AD-M`.
 - **Machine-verified theory**: every algebraic, order-theoretic, and discretization claim in Proposition 2.1 and Theorem 2.2(a)–(d) is kernel-checked in [`proofs/TPPOT.lean`](proofs/TPPOT.lean) (`< 1s`, **0 `sorry`**, zero dependencies) and [`proofs/verify_proofs.py`](proofs/verify_proofs.py).
 
